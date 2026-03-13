@@ -1,0 +1,7 @@
+{
+    "name": "CyanTheme",
+    "dataColors": ["#00E5FF", "#00B8D4", "#00838F"],
+    "background":"#FFFFFF",
+    "foreground": "#000000",
+    "tableAccent": "#00E5FF"
+}
